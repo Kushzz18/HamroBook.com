@@ -1,0 +1,10 @@
+@extends('layouts.app')
+
+@section('content')
+
+<div class="p-8">
+    <h1 class="text-2xl font-bold text-red-700">Payment Failed or Cancelled.</h1>
+    <p>Please try again.</p>
+</div>
+
+@endsection
